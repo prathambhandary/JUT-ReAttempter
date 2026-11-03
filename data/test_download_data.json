@@ -52,5 +52,15 @@
     { "exam_id": 10768, "exam_type": "JUT", "sequence": "CMP", "exam_number": 47 },
     { "exam_id": 10796, "exam_type": "JUT", "sequence": "MCP", "exam_number": 48 },
     { "exam_id": 10804, "exam_type": "JUT", "sequence": "PMC", "exam_number": 49 },
-    { "exam_id": 10825, "exam_type": "JUT", "sequence": "PMC", "exam_number": 50 }
+    { "exam_id": 10825, "exam_type": "JUT", "sequence": "PMC", "exam_number": 50 },
+    { "exam_id": 10838, "exam_type": "CT", "sequence": "PCM", "exam_number": 5 },
+    { "exam_id": 10862, "exam_type": "JUT", "sequence": "PMC", "exam_number": 51 },
+    { "exam_id": 10875, "exam_type": "JUT", "sequence": "PCM", "exam_number": 52 },
+    { "exam_id": 10891, "exam_type": "JUT", "sequence": "PCM", "exam_number": 53 },
+    { "exam_id": 10910, "exam_type": "JUT", "sequence": "PCM", "exam_number": 54 },
+    { "exam_id": 10928, "exam_type": "JUT", "sequence": "PMC", "exam_number": 55 },
+    { "exam_id": 10938, "exam_type": "JUT", "sequence": "PMC", "exam_number": 56 },
+    { "exam_id": 10948, "exam_type": "JUT", "sequence": "PCM", "exam_number": 57 },
+    { "exam_id": 10959, "exam_type": "JUT", "sequence": "PCM", "exam_number": 58 },
+    { "exam_id": 10974, "exam_type": "JUT", "sequence": "PCM", "exam_number": 59 }
 ]
